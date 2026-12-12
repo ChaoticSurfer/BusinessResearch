@@ -1,0 +1,11 @@
+name,price,category,origin,mfn_pct,china_list_pct,s232_pct,unit_cost,units,packed_kg,dims_in,apparel,freight_per_kg,returns_pct
+book nook kit FOB 9,33.59,Toys_and_Games,China,0,7.5,0,9,300,0.5,11.8x8.7x3.1,no,1.5,6
+book nook kit FOB 12,33.59,Toys_and_Games,China,0,7.5,0,12,300,0.5,11.8x8.7x3.1,no,1.5,6
+miniature house FOB 10,31.99,Toys_and_Games,China,0,7.5,0,10,300,0.8,12.6x9.4x3.9,no,1.5,6
+3d puzzle generic FOB 6,38.99,Toys_and_Games,China,0,7.5,0,6,300,1.2,12.6x9.4x2.4,no,1.5,6
+3d puzzle ROKR-class FOB 11,38.99,Toys_and_Games,China,0,7.5,0,11,300,1.2,12.6x9.4x2.4,no,1.5,6
+music box kit generic FOB 6,31.99,Toys_and_Games,China,0,7.5,0,6,300,0.6,9.4x7.1x3.1,no,1.5,6
+music box kit FOB 10,31.99,Toys_and_Games,China,0,7.5,0,10,300,0.6,9.4x7.1x3.1,no,1.5,6
+cocktail smoker FOB 5,32.99,Home_and_Kitchen_and_Kitchen,China,3.2,25,0,5,300,0.6,10.2x7.9x3.9,no,1.5,5
+fly tying kit FOB 8,55.99,Sports_and_Outdoors,China,3.7,25,0,8,300,0.9,11.8x8.7x3.9,no,1.5,5
+fly tying kit FOB 12,55.99,Sports_and_Outdoors,China,3.7,25,0,12,300,0.9,11.8x8.7x3.9,no,1.5,5

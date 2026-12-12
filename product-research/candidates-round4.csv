@@ -1,0 +1,6 @@
+name,price,category,origin,mfn_pct,china_list_pct,s232_pct,unit_cost,units,packed_kg,dims_in,apparel,freight_per_kg,returns_pct
+bee suit 3-layer $97.50 (PK FOB 26),97.5,Everything_Else,Pakistan,16,0,0,26,200,1.6,15x12x4,no,2.8,8
+bee suit 3-layer $89.99 (PK FOB 26),89.99,Everything_Else,Pakistan,16,0,0,26,200,1.6,15x12x4,no,2.8,8
+kilt outfit set $90 (PK FOB 24),90,Clothing_and_Accessories,Pakistan,10,0,0,24,200,1.8,14x11x5,no,2.8,10
+utility kilt $55 (PK FOB 14),55,Clothing_and_Accessories,Pakistan,8.1,0,0,14,200,0.9,13x10x3,yes,2.8,10
+leather work apron $57.50 (IN FOB 15),57.5,Tools_and_Home_Improvement,India,6,0,0,15,200,1.1,14x11x3,no,2.8,6

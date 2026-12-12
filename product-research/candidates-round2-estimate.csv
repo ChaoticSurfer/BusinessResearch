@@ -1,0 +1,8 @@
+name,price,category,origin,mfn_pct,china_list_pct,s232_pct,unit_cost,units,packed_kg,dims_in,apparel,freight_per_kg,returns_pct
+book nook kit (cost guess 10),33.59,Toys_and_Games,China,0,0,0,10,200,1.0,11x9x3,no,7,6
+book nook kit (cost guess 14),33.59,Toys_and_Games,China,0,0,0,14,200,1.0,11x9x3,no,7,6
+mechanical wooden model (cost 12),39.99,Toys_and_Games,China,0,0,0,12,200,1.1,12x9x3,no,7,6
+3d wooden puzzle (cost 11),38.99,Toys_and_Games,China,0,0,0,11,200,1.0,12x9x3,no,7,6
+diy miniature house (cost 9),31.99,Toys_and_Games,China,0,0,0,9,200,0.9,11x9x3,no,7,6
+cocktail smoker kit (cost 7),32.99,Home_and_Kitchen_and_Kitchen,China,3.2,25,0,7,200,0.7,9x7x4,no,7,5
+book nook kit by sea (cost 10),33.59,Toys_and_Games,China,0,0,0,10,500,1.0,11x9x3,no,1.5,6

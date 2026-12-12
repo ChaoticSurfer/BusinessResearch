@@ -1,0 +1,6 @@
+name,price,category,origin,mfn_pct,china_list_pct,s232_pct,unit_cost,units,packed_kg,dims_in,apparel,freight_per_kg,returns_pct
+sauna hat flat pack (China),21.99,Clothing_and_Accessories,China,7.9,25,0,2.3,100,0.2,11x9x0.7,yes,8,5
+sauna hat thick pack (China),21.99,Clothing_and_Accessories,China,7.9,25,0,2.3,100,0.2,11x9.5x2.4,yes,8,5
+mahjong mat (China),19.79,Toys_and_Games,China,0,7.5,0,6.5,100,0.6,16x6x6,no,8,5
+mahjong set (China),67.82,Toys_and_Games,China,0,7.5,0,30,100,4.2,14x10x7,no,6,5
+punch needle kit (China),15.96,Arts_Crafts_Sewing,China,6.6,7.5,0,4.5,100,0.35,12x9x2,no,8,5
